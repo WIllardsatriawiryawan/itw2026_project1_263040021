@@ -6,14 +6,14 @@
   --bg: #0c0c0c;
   --bg-soft: #050505;
   --bg-hero-top: #bac2ca;
-  --dot-color: #0e0e0f;
+  --dot-color: #080808;
   --header-bg: rgba(5, 5, 5, 0.92);
-  --border: #0e0f10;
+  --border: #141414;
   --border-dark: #fafafb;
 
   /* Warna teks */
-  --text: #ededf2;
-  --text-muted: #efeff6;
+  --text: #f3f4f6;
+  --text-muted: #f6f8fa;
 
   /* Warna aksen utama */
   --accent: #e7e8ea;
