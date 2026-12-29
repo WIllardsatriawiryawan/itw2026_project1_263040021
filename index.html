@@ -8,13 +8,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- HEADER & NAVIGASI -->
     <header class="site-header">
       <nav class="navbar container" aria-label="Navigasi utama">
         <a href="#home" class="logo">Willard</a>
@@ -38,18 +37,14 @@
     </header>
 
     <main>
-      <!-- SECTION 1: HERO -->
       <section id="home" class="hero">
         <div class="container hero-inner">
           <div class="hero-text">
-            <p class="hero-kicker">
-              Mahasiswa Teknik Informatika &middot; Unpas
-            </p>
+            <p class="hero-role">Mahasiswa Teknik Informatika &middot; Unpas</p>
             <h1>Willard Satria Wiryawan</h1>
             <p class="hero-desc">
-              Sedang belajar membangun halaman web dari dasar memakai HTML, CSS,
-              dan Git. Fokus saya saat ini ada di struktur kode yang rapi serta
-              tampilan yang tetap nyaman dibaca di layar HP maupun laptop.
+              Belajar membangun website statis yang rapi dan responsif dengan
+              HTML, CSS, dan Git.
             </p>
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary">Lihat Project</a>
@@ -57,103 +52,56 @@
             </div>
           </div>
 
-          <div class="hero-media">
-            <img
-              src="img/hero.webp"
-              width="340"
-              height="340"
-              class="hero-photo"
-              alt="Foto profil Willard Satria Wiryawan"
-            />
-          </div>
+          <img
+            src="img/hero.webp"
+            width="280"
+            height="280"
+            class="hero-photo"
+            alt="Foto profil Willard Satria Wiryawan"
+          />
         </div>
       </section>
 
-      <!-- SECTION 2: ABOUT -->
-      <section id="about" class="section section-alt">
-        <div class="container about-grid">
-          <div class="section-head">
-            <h2>Tentang Saya</h2>
-          </div>
-
-          <div class="about-body">
-            <p>
-              Halo, saya Willard. Saat ini saya kuliah di jurusan Teknik
-              Informatika Universitas Pasundan Bandung. Saya tertarik pada
-              pembuatan website sederhana, tata letak visual, dan cara agar
-              sebuah halaman mudah digunakan oleh pengunjung.
-            </p>
-            <p>
-              Target saya selama kuliah adalah menguasai fondasi front-end
-              dengan baik—mulai dari HTML semantik, CSS responsif, sampai alur
-              kerja Git—sebelum lanjut ke JavaScript dan pembuatan aplikasi web
-              yang lebih besar.
-            </p>
-
-            <dl class="about-meta">
-              <div>
-                <dt>Kampus</dt>
-                <dd>Universitas Pasundan, Bandung</dd>
-              </div>
-              <div>
-                <dt>Program Studi</dt>
-                <dd>Teknik Informatika</dd>
-              </div>
-              <div>
-                <dt>Fokus Saat Ini</dt>
-                <dd>HTML Semantik, CSS &amp; Git</dd>
-              </div>
-            </dl>
-          </div>
+      <section id="about" class="section">
+        <div class="container">
+          <h2>Tentang Saya</h2>
+          <p class="about-text">
+            Saya Willard, mahasiswa Teknik Informatika di Universitas Pasundan
+            Bandung yang tertarik pada pembuatan website dan desain sederhana.
+            Tujuan saya saat ini adalah menguasai dasar HTML, CSS responsif, dan
+            Git agar bisa membuat halaman web yang rapi serta mudah digunakan.
+          </p>
         </div>
       </section>
 
-      <!-- SECTION 3: SKILLS -->
       <section id="skills" class="section">
         <div class="container">
-          <div class="section-head">
-            <h2>Keahlian</h2>
-            <p>Hal dasar yang sedang saya pelajari dan praktikkan.</p>
-          </div>
+          <h2>Keahlian</h2>
 
           <div class="skills-grid">
             <article class="skill-card">
-              <span class="skill-num">01</span>
-              <h3>HTML Semantik</h3>
+              <h3>HTML</h3>
+              <p>Menyusun struktur halaman web yang semantik dan rapi.</p>
+            </article>
+
+            <article class="skill-card">
+              <h3>CSS</h3>
               <p>
-                Menyusun struktur halaman menggunakan tag yang sesuai fungsinya
-                agar rapi, mudah dipelihara, dan lolos validasi W3C.
+                Mengatur warna, tipografi, Flexbox, Grid, dan layout responsif.
               </p>
             </article>
 
             <article class="skill-card">
-              <span class="skill-num">02</span>
-              <h3>CSS &amp; Layout</h3>
-              <p>
-                Mengatur tipografi, warna dengan CSS Variables, Flexbox, Grid,
-                serta penyesuaian ukuran layar dengan pendekatan mobile-first.
-              </p>
-            </article>
-
-            <article class="skill-card">
-              <span class="skill-num">03</span>
               <h3>Web Design</h3>
-              <p>
-                Menjaga jarak antar elemen, kontras teks, dan hierarki informasi
-                supaya halaman tetap sederhana dan enak dilihat.
-              </p>
+              <p>Merancang tampilan sederhana yang jelas dan nyaman dibaca.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- SECTION 4: PROJECTS -->
-      <section id="projects" class="section section-alt">
+      <section id="projects" class="section">
         <div class="container">
-          <div class="section-head">
-            <h2>Project</h2>
-            <p>Beberapa karya dan latihan yang pernah saya kerjakan.</p>
-          </div>
+          <h2>Project</h2>
 
           <div class="projects-grid">
             <article class="project-card">
@@ -161,15 +109,13 @@
                 src="img/project-1.webp"
                 width="640"
                 height="400"
-                alt="Tampilan website portfolio pribadi Willard Satria Wiryawan"
+                alt="Tampilan website portfolio Willard Satria Wiryawan"
               />
               <div class="project-body">
-                <p class="project-meta">HTML &middot; CSS &middot; 2026</p>
                 <h3>Portfolio Website</h3>
                 <p>
-                  Website profil satu halaman ini sendiri. Dibuat tanpa
-                  JavaScript dengan navigasi sticky, hamburger menu CSS, dan
-                  dukungan mode gelap otomatis.
+                  Website profil satu halaman buatan sendiri memakai HTML dan
+                  CSS tanpa JavaScript.
                 </p>
                 <a
                   href="https://github.com/USERNAME/itw2026_project1_NIM"
@@ -177,7 +123,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Lihat repository &rarr;
+                  Lihat repository
                 </a>
               </div>
             </article>
@@ -190,14 +136,10 @@
                 alt="Tampilan rancangan game edukasi Bandung Social Challenge"
               />
               <div class="project-body">
-                <p class="project-meta">
-                  Scratch &middot; Game Design &middot; 2026
-                </p>
                 <h3>Bandung Social Challenge</h3>
                 <p>
-                  Rancangan game edukasi Scratch 5 level bertema Kota Bandung:
-                  pilah sampah sungai, anggaran sekolah, fasilitas inklusif,
-                  pengelolaan UMKM, sampai simulasi krisis wilayah.
+                  Konsep game edukasi Scratch 5 level bertema masalah sosial di
+                  Kota Bandung.
                 </p>
                 <a
                   href="https://github.com/USERNAME/GANTI_LINK_PROJECT_2"
@@ -205,7 +147,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Lihat detail &rarr;
+                  Lihat detail
                 </a>
               </div>
             </article>
@@ -215,17 +157,13 @@
                 src="img/project-3.webp"
                 width="640"
                 height="400"
-                alt="Tangkapan layar latihan landing page responsif ITW"
+                alt="Tampilan latihan landing page mata kuliah ITW"
               />
               <div class="project-body">
-                <p class="project-meta">
-                  Latihan Kelas &middot; ITW &middot; 2026
-                </p>
-                <h3>Landing Page Sederhana</h3>
+                <h3>Latihan Landing Page</h3>
                 <p>
                   Kumpulan latihan mingguan mata kuliah Internet dan Teknologi
-                  Web untuk mempraktikkan Flexbox, Grid, tabel, dan formulir di
-                  layar desktop maupun HP.
+                  Web.
                 </p>
                 <a
                   href="https://github.com/USERNAME/itw2026_NIM"
@@ -233,7 +171,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Lihat repository &rarr;
+                  Lihat repository
                 </a>
               </div>
             </article>
@@ -241,100 +179,42 @@
         </div>
       </section>
 
-      <!-- SECTION 5: CONTACT -->
       <section id="contact" class="section">
         <div class="container">
-          <div class="section-head">
-            <h2>Kontak</h2>
-            <p>
-              Kalau ada pertanyaan atau ingin mengobrol, silakan kirim pesan.
-            </p>
-          </div>
+          <h2>Kontak</h2>
 
-          <div class="contact-grid">
-            <div class="contact-info">
-              <p>
-                Kamu bisa menghubungi saya lewat formulir di samping, atau
-                langsung lewat salah satu kontak di bawah ini:
-              </p>
-
-              <ul class="contact-list">
-                <li>
-                  <span>Email</span>
-                  <a href="mailto:willard.wiryawan@gmail.com">
-                    willard.wiryawan@gmail.com
-                  </a>
-                </li>
-                <li>
-                  <span>WhatsApp</span>
-                  <a
-                    href="https://wa.me/6281212459316"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    +62 812-1245-9316
-                  </a>
-                </li>
-                <li>
-                  <span>Instagram</span>
-                  <a
-                    href="https://instagram.com/willardd._"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    @willardd._
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Ganti action dengan URL Formspree jika ingin form benar-benar terkirim -->
-            <form action="#" method="post" class="contact-form">
-              <div class="form-group">
-                <label for="nama">Nama</label>
-                <input
-                  type="text"
-                  id="nama"
-                  name="nama"
-                  placeholder="Nama lengkap"
-                  autocomplete="name"
-                  required
-                />
-              </div>
-
-              <div class="form-group">
-                <label for="email">Email</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="nama@email.com"
-                  autocomplete="email"
-                  required
-                />
-              </div>
-
-              <div class="form-group">
-                <label for="pesan">Pesan</label>
-                <textarea
-                  id="pesan"
-                  name="pesan"
-                  rows="5"
-                  placeholder="Tulis pesan di sini..."
-                  required
-                ></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-full">
-                Kirim Pesan
-              </button>
-            </form>
-          </div>
+          <ul class="contact-list">
+            <li>
+              <span>Email</span>
+              <a href="mailto:willard.wiryawan@gmail.com">
+                willard.wiryawan@gmail.com
+              </a>
+            </li>
+            <li>
+              <span>WhatsApp</span>
+              <a
+                href="https://wa.me/6281212459316"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                +62 812-1245-9316
+              </a>
+            </li>
+            <li>
+              <span>Instagram</span>
+              <a
+                href="https://instagram.com/willardd._"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @willardd._
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
 
-    <!-- FOOTER -->
     <footer class="site-footer">
       <div class="container footer-content">
         <p>&copy; 2026 Willard Satria Wiryawan</p>

@@ -1,46 +1,16 @@
-/* =========================================
-   1. VARIABEL WARNA & TIPOGRAFI (:root)
-   ========================================= */
+/* Variabel warna & font */
 :root {
-  --bg: #f8f8f6;
-  --bg-alt: #f0f0ec;
-  --surface: #ffffff;
-  --border: #dcdcd6;
-  --border-strong: #9c9c94;
-  --text: #1c1c1c;
-  --text-muted: #52524e;
-  --accent: #234059;
-  --accent-hover: #182d40;
-  --btn-bg: #1c1c1c;
-  --btn-bg-hover: #333333;
-  --btn-text: #f8f8f6;
-  --font-sans: "IBM Plex Sans", Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bg: #ffffff;
+  --border: #e5e5e5;
+  --border-dark: #999999;
+  --text: #111111;
+  --text-muted: #555555;
+  --font: "IBM Plex Sans", Arial, sans-serif;
   --radius: 6px;
   --transition: 0.2s ease;
 }
 
-/* Mode gelap otomatis (Bonus) */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #141413;
-    --bg-alt: #1b1b19;
-    --surface: #1f1f1d;
-    --border: #30302d;
-    --border-strong: #5c5c56;
-    --text: #ecece8;
-    --text-muted: #a6a69e;
-    --accent: #8cb3d9;
-    --accent-hover: #a9c8e6;
-    --btn-bg: #ecece8;
-    --btn-bg-hover: #d6d6d0;
-    --btn-text: #141413;
-  }
-}
-
-/* =========================================
-   2. RESET & ATURAN DASAR (MOBILE-FIRST)
-   ========================================= */
+/* Reset dasar (mobile-first) */
 *,
 *::before,
 *::after {
@@ -55,9 +25,9 @@ html {
 }
 
 body {
-  font-family: var(--font-sans);
   background-color: var(--bg);
   color: var(--text);
+  font-family: var(--font);
   line-height: 1.65;
   overflow-x: clip;
 }
@@ -73,12 +43,12 @@ a {
 }
 
 section[id] {
-  scroll-margin-top: 72px;
+  scroll-margin-top: 68px;
 }
 
 .container {
   width: 90%;
-  max-width: 1040px;
+  max-width: 1000px;
   margin-inline: auto;
 }
 
@@ -94,9 +64,7 @@ section[id] {
   border: 0;
 }
 
-/* =========================================
-   3. HEADER, NAVIGASI STICKY & HAMBURGER
-   ========================================= */
+/* Header & navigasi sticky */
 .site-header {
   position: sticky;
   top: 0;
@@ -109,14 +77,13 @@ section[id] {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 64px;
+  min-height: 60px;
 }
 
 .logo {
   font-size: 1.15rem;
   font-weight: 700;
   text-decoration: none;
-  letter-spacing: -0.01em;
 }
 
 .nav-toggle {
@@ -131,9 +98,9 @@ section[id] {
   flex-direction: column;
   justify-content: center;
   gap: 5px;
-  width: 38px;
-  height: 38px;
-  padding: 7px;
+  width: 36px;
+  height: 36px;
+  padding: 6px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   cursor: pointer;
@@ -141,11 +108,11 @@ section[id] {
 }
 
 .nav-hamburger:hover {
-  border-color: var(--border-strong);
+  border-color: var(--border-dark);
 }
 
 .nav-toggle:focus-visible ~ .nav-hamburger {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--text);
   outline-offset: 2px;
 }
 
@@ -159,18 +126,17 @@ section[id] {
     opacity 0.25s ease;
 }
 
-/* Menu mobile: tertutup secara default */
 .nav-menu {
   list-style: none;
   position: absolute;
   top: 100%;
   left: 0;
   right: 0;
-  background-color: var(--surface);
-  border-bottom: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  padding: 0.75rem 5% 1.15rem;
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 5% 1rem;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -183,10 +149,9 @@ section[id] {
 
 .nav-menu a {
   display: block;
-  padding: 0.65rem 0;
+  padding: 0.6rem 0;
   text-decoration: none;
   font-size: 0.95rem;
-  font-weight: 500;
   color: var(--text-muted);
   border-bottom: 1px solid var(--border);
   transition: color var(--transition);
@@ -200,7 +165,6 @@ section[id] {
   color: var(--text);
 }
 
-/* Saat checkbox dicentang */
 .nav-toggle:checked ~ .nav-menu {
   opacity: 1;
   visibility: visible;
@@ -220,13 +184,11 @@ section[id] {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* =========================================
-   4. ANIMASI MASUK (@keyframes)
-   ========================================= */
+/* Animasi masuk hero */
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
@@ -234,20 +196,15 @@ section[id] {
   }
 }
 
-/* =========================================
-   5. TOMBOL & JUDUL SECTION
-   ========================================= */
+/* Tombol */
 .btn {
   display: inline-block;
-  padding: 0.7rem 1.3rem;
-  font-family: inherit;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius);
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
-  text-align: center;
   border: 1px solid transparent;
-  border-radius: var(--radius);
-  cursor: pointer;
   transition:
     background-color var(--transition),
     border-color var(--transition),
@@ -255,92 +212,65 @@ section[id] {
 }
 
 .btn-primary {
-  background-color: var(--btn-bg);
-  color: var(--btn-text);
+  background-color: var(--text);
+  color: var(--bg);
 }
 
 .btn-primary:hover {
-  background-color: var(--btn-bg-hover);
+  background-color: #333333;
 }
 
 .btn-outline {
-  background-color: transparent;
+  background-color: var(--bg);
   color: var(--text);
-  border-color: var(--border-strong);
+  border-color: var(--border-dark);
 }
 
 .btn-outline:hover {
   border-color: var(--text);
-  background-color: var(--bg-alt);
 }
 
-.btn-full {
-  width: 100%;
-}
-
+/* Section umum */
 .section {
-  padding: 3.75rem 0;
+  padding: 3.25rem 0;
   border-top: 1px solid var(--border);
 }
 
-.section-alt {
-  background-color: var(--bg-alt);
-}
-
-.section-head {
-  margin-bottom: 2rem;
-}
-
-.section-head h2 {
-  font-size: clamp(1.45rem, 3vw, 1.9rem);
+.section h2 {
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
   font-weight: 700;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.35rem;
+  margin-bottom: 1.25rem;
 }
 
-.section-head p {
-  color: var(--text-muted);
-  font-size: 0.96rem;
-}
-
-/* =========================================
-   6. HERO
-   ========================================= */
+/* Hero */
 .hero {
-  padding: 3.25rem 0 3.75rem;
+  padding: 3rem 0 3.25rem;
 }
 
 .hero-inner {
   display: flex;
   flex-direction: column-reverse;
   align-items: flex-start;
-  gap: 2rem;
+  gap: 1.75rem;
+  animation: fadeIn 0.5s ease-out both;
 }
 
-.hero-text {
-  max-width: 560px;
-  animation: fadeIn 0.55s ease-out both;
-}
-
-.hero-kicker {
-  font-size: 0.88rem;
-  font-weight: 500;
+.hero-role {
+  font-size: 0.9rem;
   color: var(--text-muted);
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.5rem;
 }
 
 .hero-text h1 {
-  font-size: clamp(2rem, 6vw, 3rem);
-  line-height: 1.12;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  margin-bottom: 1rem;
+  font-size: clamp(1.9rem, 5.5vw, 2.75rem);
+  line-height: 1.15;
+  margin-bottom: 0.85rem;
 }
 
 .hero-desc {
+  max-width: 480px;
   color: var(--text-muted);
-  font-size: 1rem;
-  margin-bottom: 1.6rem;
+  margin-bottom: 1.4rem;
 }
 
 .hero-actions {
@@ -349,95 +279,42 @@ section[id] {
   gap: 0.75rem;
 }
 
-.hero-media {
-  animation: fadeIn 0.55s ease-out 0.1s both;
-}
-
 .hero-photo {
-  width: min(220px, 100%);
+  width: min(210px, 100%);
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: top center;
   border-radius: var(--radius);
   border: 1px solid var(--border);
-  background-color: var(--bg-alt);
 }
 
-/* =========================================
-   7. ABOUT
-   ========================================= */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-}
-
-.about-grid .section-head {
-  margin-bottom: 0;
-}
-
-.about-body p {
-  color: var(--text-muted);
-  margin-bottom: 1rem;
-}
-
-.about-meta {
-  margin-top: 1.5rem;
-  border-top: 1px solid var(--border);
-}
-
-.about-meta div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.about-meta dt {
-  font-size: 0.82rem;
-  font-weight: 600;
+/* Tentang Saya */
+.about-text {
+  max-width: 650px;
   color: var(--text-muted);
 }
 
-.about-meta dd {
-  font-size: 0.95rem;
-  color: var(--text);
-}
-
-/* =========================================
-   8. SKILLS (GRID)
-   ========================================= */
+/* Keahlian */
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
+  gap: 1rem;
 }
 
 .skill-card {
-  background-color: var(--surface);
+  padding: 1.25rem;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 1.5rem;
   transition: border-color var(--transition);
 }
 
 .skill-card:hover {
-  border-color: var(--border-strong);
-}
-
-.skill-num {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  margin-bottom: 0.75rem;
+  border-color: var(--border-dark);
 }
 
 .skill-card h3 {
-  font-size: 1.08rem;
-  font-weight: 600;
-  margin-bottom: 0.45rem;
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
 }
 
 .skill-card p {
@@ -445,27 +322,24 @@ section[id] {
   color: var(--text-muted);
 }
 
-/* =========================================
-   9. PROJECTS (GRID)
-   ========================================= */
+/* Project */
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 .project-card {
-  background-color: var(--surface);
+  display: flex;
+  flex-direction: column;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
   transition: border-color var(--transition);
 }
 
 .project-card:hover {
-  border-color: var(--border-strong);
+  border-color: var(--border-dark);
 }
 
 .project-card img {
@@ -473,33 +347,24 @@ section[id] {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-bottom: 1px solid var(--border);
-  background-color: var(--bg-alt);
 }
 
 .project-body {
-  padding: 1.25rem;
+  padding: 1.15rem;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 
-.project-meta {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  margin-bottom: 0.45rem;
-}
-
 .project-body h3 {
-  font-size: 1.08rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
 }
 
-.project-body p:not(.project-meta) {
+.project-body p {
   font-size: 0.93rem;
   color: var(--text-muted);
-  margin-bottom: 1.15rem;
+  margin-bottom: 1rem;
   flex-grow: 1;
 }
 
@@ -507,35 +372,19 @@ section[id] {
   align-self: flex-start;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--accent);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition:
-    color var(--transition),
-    border-color var(--transition);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition);
 }
 
 .project-link:hover {
-  color: var(--accent-hover);
-  border-bottom-color: currentColor;
-}
-
-/* =========================================
-   10. CONTACT & FORM
-   ========================================= */
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-}
-
-.contact-info > p {
   color: var(--text-muted);
-  margin-bottom: 1.25rem;
 }
 
+/* Kontak */
 .contact-list {
   list-style: none;
+  max-width: 520px;
   border-top: 1px solid var(--border);
 }
 
@@ -548,90 +397,35 @@ section[id] {
 }
 
 .contact-list span {
-  font-size: 0.82rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-muted);
 }
 
 .contact-list a {
-  font-size: 0.95rem;
-  color: var(--accent);
-  text-decoration: none;
   align-self: flex-start;
-  border-bottom: 1px solid transparent;
-  transition:
-    color var(--transition),
-    border-color var(--transition);
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  transition: color var(--transition);
 }
 
 .contact-list a:hover {
-  color: var(--accent-hover);
-  border-bottom-color: currentColor;
-}
-
-.contact-form {
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-}
-
-.form-group {
-  margin-bottom: 1.1rem;
-}
-
-.form-group label {
-  display: block;
-  font-size: 0.9rem;
-  font-weight: 600;
-  margin-bottom: 0.35rem;
-}
-
-.form-group input,
-.form-group textarea {
-  width: 100%;
-  font-family: inherit;
-  font-size: 0.95rem;
-  color: var(--text);
-  background-color: var(--bg);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius);
-  padding: 0.7rem 0.85rem;
-  transition: border-color var(--transition);
-}
-
-.form-group input::placeholder,
-.form-group textarea::placeholder {
   color: var(--text-muted);
-  opacity: 0.8;
 }
 
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: 2px solid var(--accent);
-  outline-offset: -1px;
-  border-color: var(--accent);
-}
-
-.form-group textarea {
-  resize: vertical;
-  min-height: 120px;
-}
-
-/* =========================================
-   11. FOOTER
-   ========================================= */
+/* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
-  background-color: var(--bg-alt);
-  padding: 1.75rem 0;
+  padding: 1.5rem 0;
 }
 
 .footer-content {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.85rem;
+  gap: 0.75rem;
   text-align: center;
 }
 
@@ -644,7 +438,7 @@ section[id] {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 1.2rem;
+  gap: 1.1rem;
 }
 
 .footer-nav a {
@@ -658,9 +452,7 @@ section[id] {
   color: var(--text);
 }
 
-/* =========================================
-   12. TABLET (>= 768px)
-   ========================================= */
+/* Tablet (>= 768px) */
 @media (min-width: 768px) {
   .nav-hamburger,
   .nav-toggle {
@@ -670,9 +462,8 @@ section[id] {
   .nav-menu {
     position: static;
     flex-direction: row;
-    gap: 1.75rem;
+    gap: 1.5rem;
     padding: 0;
-    background-color: transparent;
     border-bottom: none;
     opacity: 1;
     visibility: visible;
@@ -682,7 +473,7 @@ section[id] {
   }
 
   .nav-menu a {
-    padding: 0.25rem 0;
+    padding: 0.2rem 0;
     border-bottom: 1px solid transparent;
     transition:
       color var(--transition),
@@ -694,11 +485,11 @@ section[id] {
   }
 
   .section {
-    padding: 4.5rem 0;
+    padding: 4rem 0;
   }
 
   .hero {
-    padding: 4.5rem 0 5rem;
+    padding: 4rem 0 4.5rem;
   }
 
   .hero-inner {
@@ -709,18 +500,7 @@ section[id] {
   }
 
   .hero-photo {
-    width: 280px;
-  }
-
-  .about-grid {
-    grid-template-columns: 0.35fr 0.65fr;
-    gap: 3rem;
-  }
-
-  .about-meta div {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: baseline;
+    width: 260px;
   }
 
   .skills-grid,
@@ -728,14 +508,10 @@ section[id] {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .contact-grid {
-    grid-template-columns: 0.9fr 1.1fr;
-    gap: 3rem;
-    align-items: start;
-  }
-
-  .contact-form {
-    padding: 1.75rem;
+  .contact-list li {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
   }
 
   .footer-content {
@@ -745,12 +521,10 @@ section[id] {
   }
 }
 
-/* =========================================
-   13. DESKTOP (>= 1024px)
-   ========================================= */
+/* Desktop (>= 1024px) */
 @media (min-width: 1024px) {
   .hero-photo {
-    width: 320px;
+    width: 280px;
   }
 
   .skills-grid,
@@ -759,9 +533,7 @@ section[id] {
   }
 }
 
-/* =========================================
-   14. REDUCED MOTION (BONUS)
-   ========================================= */
+/* Reduced motion (opsional bonus) */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
