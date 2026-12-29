@@ -224,31 +224,29 @@
         </div>
       </section>
 
-      <!-- SECTION 5: CONTACT -->
+      <!-- CONTACT -->
       <section id="contact" class="section">
-        <div class="container">
-          <div class="title">
-            <h2>Contact <span>Me</span></h2>
-            <p>Mari berdiskusi atau terhubung untuk kolaborasi.</p>
-          </div>
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <p class="eyebrow">04 · Kontak</p>
+            <h2>Mari terhubung</h2>
+            <p class="contact-desc">
+              Terbuka untuk diskusi seputar tugas kuliah, proyek web ringan,
+              atau kolaborasi belajar bersama.
+            </p>
 
-          <div class="contact-grid">
-            <div class="contact-info">
-              <h3>Informasi Kontak</h3>
-              <p>
-                Silakan kirim pesan melalui formulir di samping atau hubungi
-                saya langsung lewat kanal berikut:
-              </p>
-
-              <ul class="contact-list">
-                <li>
-                  <strong>Email:</strong>
+          <dl class="contact-list">
+              <div>
+                <dt>Email</dt>
+                <dd>
                   <a href="mailto:willard.wiryawan@gmail.com">
                     willard.wiryawan@gmail.com
                   </a>
-                </li>
-                <li>
-                  <strong>WhatsApp:</strong>
+                </dd>
+              </div>
+              <div>
+                <dt>WhatsApp</dt>
+                <dd>
                   <a
                     href="https://wa.me/6281212459316"
                     target="_blank"
@@ -256,9 +254,11 @@
                   >
                     +62 812-1245-9316
                   </a>
-                </li>
-                <li>
-                  <strong>Instagram:</strong>
+                </dd>
+              </div>
+              <div>
+                <dt>Instagram</dt>
+                <dd>
                   <a
                     href="https://instagram.com/willardd._"
                     target="_blank"
@@ -266,92 +266,64 @@
                   >
                     @willardd._
                   </a>
-                </li>
-              </ul>
-
-              <div class="contact-links">
-                <a
-                  href="mailto:willard.wiryawan@gmail.com"
-                  class="btn btn-outline"
-                >
-                  Email
-                </a>
-                <a
-                  href="https://wa.me/6281212459316"
-                  class="btn btn-outline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  WhatsApp
-                </a>
-                <a
-                  href="https://instagram.com/willardd._"
-                  class="btn btn-outline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Instagram
-                </a>
+                </dd>
               </div>
+            </dl>
+          </div>
+
+          <form action="#" method="post" class="contact-form">
+            <div class="form-group">
+              <label for="nama">Nama lengkap</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Nama Anda"
+                autocomplete="name"
+                required
+              >
             </div>
 
-            <!-- Ganti action dengan URL Formspree Anda jika ingin mengklaim bonus Form Terkirim -->
-            <form action="#" method="post" class="contact-form">
-              <div class="form-group">
-                <label for="nama">Nama Lengkap</label>
-                <input
-                  type="text"
-                  id="nama"
-                  name="nama"
-                  placeholder="Masukkan nama lengkap Anda"
-                  autocomplete="name"
-                  required
-                />
-              </div>
+            <div class="form-group">
+              <label for="email">Alamat email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nama@email.com"
+                autocomplete="email"
+                required
+              >
+            </div>
 
-              <div class="form-group">
-                <label for="email">Alamat Email</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="nama@email.com"
-                  autocomplete="email"
-                  required
-                />
-              </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="5"
+                placeholder="Tuliskan pesan singkat Anda..."
+                required
+              ></textarea>
+            </div>
 
-              <div class="form-group">
-                <label for="pesan">Pesan</label>
-                <textarea
-                  id="pesan"
-                  name="pesan"
-                  rows="5"
-                  placeholder="Tulis pesan atau keperluan Anda di sini..."
-                  required
-                ></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-full">
-                Kirim Pesan
-              </button>
-            </form>
-          </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Kirim Pesan
+            </button>
+          </form>
         </div>
       </section>
     </main>
 
-    <!-- FOOTER -->
     <footer class="site-footer">
-      <div class="container footer-content">
-        <p class="footer-brand">Willard &copy; 2026 Willard Satria Wiryawan.</p>
-
+      <div class="container footer-inner">
+        <p>&copy; 2026 Willard Satria Wiryawan</p>
         <nav class="footer-nav" aria-label="Navigasi footer">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="#home">Atas</a>
+          <a href="#about">Tentang</a>
+          <a href="#skills">Keahlian</a>
+          <a href="#projects">Proyek</a>
+          <a href="#contact">Kontak</a>
         </nav>
       </div>
     </footer>
