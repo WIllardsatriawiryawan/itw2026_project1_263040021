@@ -2,23 +2,25 @@
    VARIABEL DESAIN (:root)
    ========================================= */
 :root {
-  /* Warna dasar & latar */
-  --bg: #0c0c0c;
-  --bg-soft: #050505;
-  --bg-hero-top: #bac2ca;
-  --dot-color: #080808;
-  --header-bg: rgba(5, 5, 5, 0.92);
-  --border: #141414;
-  --border-dark: #fafafb;
+  color-scheme: dark;
 
-  /* Warna teks */
+  /* Warna dasar & latar  */
+  --bg: #0c0c0c;
+  --bg-soft: #141416;
+  --bg-hero-top: #1c2026;
+  --dot-color: #2f3540;
+  --header-bg: rgba(12, 12, 12, 0.92);
+  --border: #2a2c32;
+  --border-dark: #8e94a0;
+
+  /* Warna teks  */
   --text: #f3f4f6;
-  --text-muted: #f6f8fa;
+  --text-muted: #a8aeb8;
 
   /* Warna aksen utama */
-  --accent: #e7e8ea;
-  --accent-hover: #f0f5fb;
-  --accent-soft: #e6ebf2;
+  --accent: #e5e7eb;
+  --accent-hover: #ffffff;
+  --accent-soft: #262b33;
 
   /* Tipografi */
   --font: "IBM Plex Sans", Arial, sans-serif;
@@ -27,12 +29,12 @@
   --text-h2: clamp(1.45rem, 3vw, 1.8rem);
   --text-h1: clamp(1.95rem, 5.5vw, 2.75rem);
 
-  /* Sudut & bayangan halus */
+  /* Sudut & bayangan */
   --radius: 8px;
   --radius-lg: 12px;
   --radius-full: 50%;
-  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 10px 24px rgba(15, 23, 42, 0.08);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.45);
 
   /* Tata letak & jarak */
   --container-max: 1000px;
@@ -78,6 +80,15 @@ a {
   color: inherit;
 }
 
+/* Indikator fokus yang jelas untuk navigasi keyboard */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
 section[id] {
   scroll-margin-top: 68px;
 }
@@ -95,7 +106,7 @@ section[id] {
   padding: 0;
   margin: -1px;
   overflow: hidden;
-  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
   white-space: nowrap;
   border: 0;
 }
@@ -117,7 +128,7 @@ section[id] {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 62px;
+  min-height: 64px;
 }
 
 .logo {
@@ -138,17 +149,20 @@ section[id] {
   flex-direction: column;
   justify-content: center;
   gap: 5px;
-  width: 36px;
-  height: 36px;
-  padding: 6px;
-  border: 1px solid var(--border);
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid var(--border-dark);
   border-radius: var(--radius);
   cursor: pointer;
-  transition: border-color var(--transition);
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
 }
 
 .nav-hamburger:hover {
-  border-color: var(--border-dark);
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
 }
 
 .nav-toggle:focus-visible ~ .nav-hamburger {
@@ -174,7 +188,7 @@ section[id] {
   right: 0;
   display: flex;
   flex-direction: column;
-  background-color: var(--bg);
+  background-color: var(--bg-soft);
   border-bottom: 1px solid var(--border);
   box-shadow: var(--shadow-sm);
   padding: 0.5rem 5% 1rem;
@@ -190,7 +204,7 @@ section[id] {
 
 .nav-menu a {
   display: block;
-  padding: 0.6rem 0;
+  padding: 0.7rem 0;
   text-decoration: none;
   font-size: 0.95rem;
   color: var(--text-muted);
@@ -203,7 +217,7 @@ section[id] {
 }
 
 .nav-menu a:hover {
-  color: var(--accent);
+  color: var(--accent-hover);
 }
 
 .nav-toggle:checked ~ .nav-menu {
@@ -244,12 +258,14 @@ section[id] {
    ========================================= */
 .btn {
   display: inline-block;
-  padding: 0.68rem 1.3rem;
+  padding: 0.7rem 1.3rem;
   border-radius: var(--radius);
+  font-family: inherit;
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
   border: 1px solid transparent;
+  cursor: pointer;
   transition:
     background-color var(--transition),
     border-color var(--transition),
@@ -276,11 +292,11 @@ section[id] {
 .btn-outline:hover {
   background-color: var(--accent-soft);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-hover);
 }
 
 /* =========================================
-   SECTION UMUM (SELANG-SELING PUTIH & SOFT)
+   SECTION UMUM
    ========================================= */
 .section {
   padding: var(--section-space) 0;
@@ -299,18 +315,17 @@ section[id] {
 }
 
 /* =========================================
-   HERO (GRADASI HALUS + DOT GRID)
+   HERO (GRADASI GELAP HALUS + DOT GRID)
    ========================================= */
 .hero {
   position: relative;
   overflow: hidden;
   padding: 3.5rem 0 4rem;
   background:
-    radial-gradient(circle at 82% 40%, var(--accent-soft) 0%, transparent 45%),
+    radial-gradient(circle at 82% 40%, var(--accent-soft) 0%, transparent 48%),
     linear-gradient(180deg, var(--bg-hero-top) 0%, var(--bg) 100%);
 }
 
-/* Pola titik halus yang memudar di sekitar tepi */
 .hero::before {
   content: "";
   position: absolute;
@@ -343,7 +358,7 @@ section[id] {
 .hero-role {
   font-size: var(--text-sm);
   font-weight: 600;
-  color: var(--accent);
+  color: var(--text-muted);
   margin-bottom: 0.5rem;
 }
 
@@ -372,7 +387,7 @@ section[id] {
   flex-shrink: 0;
   padding: 8px;
   border-radius: var(--radius-full);
-  background-color: var(--bg);
+  background-color: var(--bg-soft);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-md);
 }
@@ -383,7 +398,7 @@ section[id] {
   inset: -12px;
   border-radius: var(--radius-full);
   border: 1px dashed var(--border-dark);
-  opacity: 0.45;
+  opacity: 0.5;
   pointer-events: none;
 }
 
@@ -416,7 +431,7 @@ section[id] {
   padding: 1.35rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background-color: var(--bg);
+  background-color: var(--bg-soft);
   box-shadow: var(--shadow-sm);
   transition:
     border-color var(--transition),
@@ -497,6 +512,7 @@ section[id] {
 
 .project-link {
   align-self: flex-start;
+  padding-block: 0.25rem;
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--accent);
@@ -534,6 +550,7 @@ section[id] {
 
 .contact-list a {
   align-self: flex-start;
+  padding-block: 0.2rem;
   font-size: 0.95rem;
   color: var(--accent);
   text-decoration: underline;
@@ -634,6 +651,7 @@ section[id] {
 }
 
 .footer-nav a {
+  padding-block: 0.2rem;
   font-size: var(--text-sm);
   color: var(--text-muted);
   text-decoration: none;
@@ -641,7 +659,7 @@ section[id] {
 }
 
 .footer-nav a:hover {
-  color: var(--accent);
+  color: var(--accent-hover);
 }
 
 /* =========================================
