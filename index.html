@@ -53,7 +53,7 @@
           </div>
 
           <img
-            src="img/hero.webp"
+            src="images/images1.png"
             width="280"
             height="280"
             class="hero-photo"
@@ -67,9 +67,9 @@
           <h2>Tentang Saya</h2>
           <p class="about-text">
             Saya Willard, mahasiswa Teknik Informatika di Universitas Pasundan
-            Bandung yang tertarik pada pembuatan website dan desain sederhana.
-            Tujuan saya saat ini adalah menguasai dasar HTML, CSS responsif, dan
-            Git agar bisa membuat halaman web yang rapi serta mudah digunakan.
+            yang tertarik pada pembuatan website dan desain sederhana. Tujuan
+            saya saat ini adalah menguasai dasar HTML, CSS responsif, dan Git
+            agar bisa membuat halaman web yang rapi serta mudah digunakan.
           </p>
         </div>
       </section>
@@ -211,21 +211,48 @@
               </a>
             </li>
           </ul>
+
+          <form action="#" method="post" class="contact-form">
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Nama lengkap"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nama@email.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="4"
+                placeholder="Tulis pesan..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              Kirim
+            </button>
+          </form>
         </div>
       </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-content">
-        <p>&copy; 2026 Willard Satria Wiryawan</p>
-        <nav class="footer-nav" aria-label="Navigasi footer">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </footer>
   </body>
 </html>
