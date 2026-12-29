@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0c0c0c" stroke="#ededf2" stroke-width="2" />
+  <text x="32" y="34" dominant-baseline="middle" text-anchor="middle" fill="#ededf2" font-family="Arial, sans-serif" font-size="32" font-weight="700">W</text>
+</svg>
