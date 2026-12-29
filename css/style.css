@@ -405,184 +405,168 @@ section[id] {
 }
 
 /* =========================================
-   8. SKILLS SECTION (GRID)
+   8. SKILLS
    ========================================= */
 .skills-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-}
-
-.skill-card {
-  background-color: var(--surface-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.75rem;
-  transition:
-    transform var(--transition),
-    box-shadow var(--transition),
-    border-color var(--transition);
-}
-
-.skill-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow);
-  border-color: var(--primary-text);
-}
-
-.skill-icon {
-  width: 52px;
-  height: 52px;
-  border-radius: 12px;
-  background-color: var(--primary-soft);
-  color: var(--primary-text);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 1.1rem;
-}
-
-.skill-card h3 {
-  font-size: 1.15rem;
-  margin-bottom: 0.45rem;
-}
-
-.skill-card p {
-  color: var(--text-muted);
-  font-size: 0.94rem;
-}
-
-/* =========================================
-   9. PROJECTS SECTION (GRID)
-   ========================================= */
-.projects-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-}
-
-.project-card {
-  background-color: var(--surface-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition:
-    transform var(--transition),
-    box-shadow var(--transition),
-    border-color var(--transition);
-}
-
-.project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow);
-  border-color: var(--primary-text);
-}
-
-.project-card img {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  background-color: var(--primary-soft);
-}
-
-.project-body {
-  padding: 1.4rem;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-}
-
-.project-body h3 {
-  font-size: 1.15rem;
-  margin-bottom: 0.55rem;
-}
-
-.project-body p {
-  color: var(--text-muted);
-  font-size: 0.94rem;
-  margin-bottom: 1.15rem;
-  flex-grow: 1;
-}
-
-.project-link {
-  display: inline-block;
-  align-self: flex-start;
-  font-weight: 700;
-  font-size: 0.92rem;
-  color: var(--primary-text);
-  text-decoration: none;
-  transition:
-    transform var(--transition),
-    color var(--transition);
-}
-
-.project-link:hover {
-  transform: translateX(4px);
-  color: var(--primary-hover);
-}
-
-/* =========================================
-   10. CONTACT SECTION & FORM
-   ========================================= */
-.contact-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
 }
 
-.contact-info h3 {
-  font-size: 1.3rem;
-  margin-bottom: 0.65rem;
+.skill-item {
+  border-top: 1px solid var(--border);
+  padding-top: 1.35rem;
 }
 
-.contact-info > p {
-  color: var(--text-muted);
+.item-index {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.75rem;
+}
+
+.skill-item h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.skill-item p {
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+/* =========================================
+   9. PROJECTS
+   ========================================= */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--transition);
+}
+
+.project-card:hover {
+  border-color: var(--accent);
+}
+
+.project-card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.project-body {
+  padding: 1.4rem 1.5rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.project-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.4rem;
+}
+
+.project-body h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.6rem;
+}
+
+.project-body > p:not(.project-meta) {
+  font-size: 0.93rem;
+  color: var(--muted);
   margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.project-body .text-link {
+  align-self: flex-start;
+}
+
+/* =========================================
+   10. CONTACT & FORM
+   ========================================= */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+.contact-info h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 0.9rem;
+}
+
+.contact-desc {
+  color: var(--muted);
+  max-width: 42ch;
+  margin-bottom: 2rem;
 }
 
 .contact-list {
-  list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.7rem;
-  margin-bottom: 1.5rem;
+  gap: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+}
+
+.contact-list dt {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.15rem;
 }
 
 .contact-list a {
-  color: var(--primary-text);
   text-decoration: none;
-  font-weight: 500;
-  transition: color var(--transition);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1px;
+  font-size: 0.95rem;
+  transition:
+    color var(--transition),
+    border-color var(--transition);
 }
 
 .contact-list a:hover {
-  text-decoration: underline;
-}
-
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .contact-form {
-  background-color: var(--surface);
+  background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 1.5rem;
+  padding: 1.75rem;
 }
 
 .form-group {
-  margin-bottom: 1.15rem;
+  margin-bottom: 1.25rem;
 }
 
 .form-group label {
   display: block;
-  font-weight: 600;
-  font-size: 0.92rem;
-  margin-bottom: 0.4rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  margin-bottom: 0.45rem;
 }
 
 .form-group input,
@@ -590,21 +574,18 @@ section[id] {
   width: 100%;
   font-family: inherit;
   font-size: 0.95rem;
-  color: var(--text);
-  background-color: var(--surface-card);
-  border: 1.5px solid var(--border);
-  border-radius: 10px;
-  padding: 0.75rem 0.95rem;
-  transition:
-    border-color var(--transition),
-    box-shadow var(--transition);
+  color: var(--ink);
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.72rem 0.9rem;
+  transition: border-color var(--transition);
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: var(--primary-text);
-  box-shadow: 0 0 0 3px var(--primary-soft);
+  border-color: var(--accent);
 }
 
 .form-group textarea {
@@ -616,49 +597,35 @@ section[id] {
    11. FOOTER
    ========================================= */
 .site-footer {
-  background-color: var(--footer-bg);
-  color: var(--footer-text);
+  border-top: 1px solid var(--border);
   padding: 2rem 0;
+  font-size: 0.86rem;
+  color: var(--muted);
 }
 
-.footer-content {
+.footer-inner {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 1rem;
-}
-
-.footer-brand {
-  font-size: 0.92rem;
-  color: var(--footer-muted);
-}
-
-.footer-brand span {
-  color: var(--footer-accent);
-  font-weight: 700;
+  gap: 0.9rem;
 }
 
 .footer-nav {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 1.25rem;
 }
 
 .footer-nav a {
-  font-size: 0.9rem;
   text-decoration: none;
-  color: var(--footer-text);
   transition: color var(--transition);
 }
 
 .footer-nav a:hover {
-  color: var(--footer-accent);
+  color: var(--ink);
 }
 
 /* =========================================
-   12. TABLET BREAKPOINT (>= 768px)
+   12. TABLET (>= 768px)
    ========================================= */
 @media (min-width: 768px) {
   .nav-hamburger,
@@ -670,11 +637,10 @@ section[id] {
     position: static;
     flex-direction: row;
     align-items: center;
-    gap: 1.5rem;
+    gap: 2rem;
     padding: 0;
-    background-color: transparent;
     border-bottom: none;
-    box-shadow: none;
+    background-color: transparent;
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
@@ -682,51 +648,48 @@ section[id] {
   }
 
   .nav-menu a {
-    padding: 0.4rem 0;
-  }
-
-  .nav-menu a:hover {
-    background-color: transparent;
+    border-bottom: none;
+    padding: 0.25rem 0;
+    font-size: 0.9rem;
   }
 
   .nav-menu .nav-cta {
-    background-color: var(--primary);
-    color: #ffffff;
-    padding: 0.5rem 1.15rem;
-    border-radius: 999px;
+    color: var(--accent);
+    font-weight: 500;
+    border-bottom: 1px solid var(--accent);
   }
 
   .nav-menu .nav-cta:hover {
-    background-color: var(--primary-hover);
-    color: #ffffff;
+    opacity: 0.75;
+    color: var(--accent);
   }
 
   .section {
-    padding: 5rem 0;
+    padding: 5.5rem 0;
   }
 
   .hero {
-    padding: 4.5rem 0 5.5rem;
+    padding: 5rem 0 6rem;
   }
 
-  .hero-inner {
-    flex-direction: row;
-    justify-content: space-between;
-    text-align: left;
+  .hero-grid {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3.5rem;
   }
 
-  .hero-actions {
-    justify-content: flex-start;
-  }
-
-  .hero-photo {
-    width: 320px;
+  .hero-figure {
+    justify-self: end;
   }
 
   .about-grid {
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 3.5rem;
     align-items: start;
-    gap: 3rem;
+  }
+
+  .profile-meta {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem 2rem;
   }
 
   .skills-grid,
@@ -735,8 +698,8 @@ section[id] {
   }
 
   .contact-grid {
-    grid-template-columns: 1fr 1.15fr;
-    gap: 2.5rem;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 3.5rem;
     align-items: start;
   }
 
@@ -744,21 +707,17 @@ section[id] {
     padding: 2rem;
   }
 
-  .footer-content {
+  .footer-inner {
     flex-direction: row;
     justify-content: space-between;
-    text-align: left;
+    align-items: center;
   }
 }
 
 /* =========================================
-   13. DESKTOP BREAKPOINT (>= 1024px)
+   13. DESKTOP (>= 1024px)
    ========================================= */
 @media (min-width: 1024px) {
-  .hero-photo {
-    width: 360px;
-  }
-
   .skills-grid,
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -766,7 +725,7 @@ section[id] {
 }
 
 /* =========================================
-   14. REDUCED MOTION (AKSESIBILITAS / BONUS)
+   14. REDUCED MOTION
    ========================================= */
 @media (prefers-reduced-motion: reduce) {
   html {
