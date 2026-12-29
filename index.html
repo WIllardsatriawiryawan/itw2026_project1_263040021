@@ -13,12 +13,11 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
-    <header class="site-header">
+  <header class="site-header">
       <nav class="navbar container" aria-label="Navigasi utama">
         <a href="#home" class="logo">Willard</a>
 
-        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
         <label for="nav-toggle" class="nav-hamburger">
           <span class="sr-only">Buka atau tutup menu navigasi</span>
           <span class="bar bar-top" aria-hidden="true"></span>
@@ -40,11 +39,12 @@
       <section id="home" class="hero">
         <div class="container hero-inner">
           <div class="hero-text">
-            <p class="hero-role">Mahasiswa Teknik Informatika &middot; Unpas</p>
+            <p class="hero-role">Hallo &middot; Perkenalkan Nama Saya</p>
             <h1>Willard Satria Wiryawan</h1>
             <p class="hero-desc">
-              Belajar membangun website statis yang rapi dan responsif dengan
-              HTML, CSS, dan Git.
+              Sedang belajar membangun halaman web dari dasar memakai HTML,
+              CSS, dan Git. Fokus saya saat ini ada di struktur kode yang rapi
+              serta tampilan yang tetap nyaman dibaca di berbagai ukuran layar.
             </p>
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary">Lihat Project</a>
@@ -52,17 +52,19 @@
             </div>
           </div>
 
-          <img
-            src="images/fotojpeg.jpeg"
-            width="280"
-            height="280"
-            class="hero-photo"
-            alt="Foto profil Willard Satria Wiryawan"
-          />
+          <div class="hero-media">
+            <img
+              src="images/fotojpeg.jpeg"
+              width="280"
+              height="280"
+              class="hero-photo"
+              alt="Foto profil Willard Satria Wiryawan"
+            >
+          </div>
         </div>
       </section>
 
-      <section id="about" class="section">
+      <section id="about" class="section section-soft">
         <div class="container">
           <h2>Tentang Saya</h2>
           <p class="about-text">
@@ -86,9 +88,7 @@
 
             <article class="skill-card">
               <h3>CSS</h3>
-              <p>
-                Mengatur warna, tipografi, Flexbox, Grid, dan layout responsif.
-              </p>
+              <p>Mengatur warna, tipografi, Flexbox, Grid, dan layout responsif.</p>
             </article>
 
             <article class="skill-card">
@@ -99,7 +99,7 @@
         </div>
       </section>
 
-      <section id="projects" class="section">
+      <section id="projects" class="section section-soft">
         <div class="container">
           <h2>Project</h2>
 
@@ -110,15 +110,14 @@
                 width="640"
                 height="400"
                 alt="Tampilan website portfolio Willard Satria Wiryawan"
-              />
+              >
               <div class="project-body">
-                <h3>Portfolio Website</h3>
+                <h3>Studi Kasus 1 — Profil Windah Basudara</h3>
                 <p>
-                  Website profil satu halaman buatan sendiri memakai HTML dan
-                  CSS tanpa JavaScript.
+                  Pada studi kasus ini, saya membuat halaman profil bertema gelap untuk streamer gaming Windah Basudara. Saya menyusun navigasi sederhana di bagian atas, kartu biodata, tampilan area siaran langsung (LIVE NOW), dan jadwal streaming dalam tata letak dua kolom.
                 </p>
                 <a
-                  href="https://github.com/USERNAME/itw2026_project1_NIM"
+                  href="https://github.com/WIllardsatriawiryawan/itw2026_263040021/blob/main/wpubelajarweb/13-css-basic-layouting/latihan-streamer-page-.html"
                   class="project-link"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -134,20 +133,19 @@
                 width="640"
                 height="400"
                 alt="Tampilan rancangan game edukasi Bandung Social Challenge"
-              />
+              >
               <div class="project-body">
-                <h3>Bandung Social Challenge</h3>
+                <h3>Studi Kasus 2 — Profil Musisi Hindia</h3>
                 <p>
-                  Konsep game edukasi Scratch 5 level bertema masalah sosial di
-                  Kota Bandung.
+                  Di latihan ini, saya merancang halaman biodata musisi indie Hindia dengan nuansa gelap minimalis. Bagian yang saya kerjakan meliputi label genre, tampilan album, penataan teks biografi singkat, serta tiga kartu statistik pendengar di bagian bawah.
                 </p>
                 <a
-                  href="https://github.com/USERNAME/GANTI_LINK_PROJECT_2"
+                  href="https://github.com/WIllardsatriawiryawan/itw2026_263040021/tree/main/wpubelajarweb/12-studi-kasus-2"
                   class="project-link"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Lihat detail
+                  Lihat Repository
                 </a>
               </div>
             </article>
@@ -157,21 +155,20 @@
                 src="images/studi kasus3.jpeg"
                 width="640"
                 height="400"
-                alt="Tampilan latihan landing page mata kuliah ITW"
-              />
+                alt="Tampilan studi kasus komponen kartu produk sepatu"
+              >
               <div class="project-body">
-                <h3>Latihan Landing Page</h3>
+                <h3>Product Card Sneakers</h3>
                 <p>
-                  Kumpulan latihan mingguan mata kuliah Internet dan Teknologi
-                  Web.
+                  Studi kasus yang saya kerjakan berupa komponen kartu produk sepatu Nike Air Force 1 memakai HTML dan CSS. Saya mengatur tampilan harga promo, tombol keranjang, serta pilihan ukuran US (8–12) yang bisa diklik menggunakan radio button
                 </p>
                 <a
-                  href="https://github.com/USERNAME/itw2026_NIM"
+                  href="https://github.com/WIllardsatriawiryawan/itw2026_263040021/blob/main/wpubelajarweb/11-box-model/latihan-sneakers-card.html"
                   class="project-link"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Lihat repository
+                  Lihat project
                 </a>
               </div>
             </article>
@@ -254,5 +251,19 @@
           </form>
         </div>
       </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2026 Willard Satria Wiryawan</p>
+        <nav class="footer-nav" aria-label="Navigasi footer">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
