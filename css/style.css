@@ -1,13 +1,43 @@
-/* Variabel warna & font */
+/* =========================================
+   VARIABEL DESAIN (:root)
+   ========================================= */
 :root {
-  --bg: #f4f5f7;
-  --border: #04049b;
-  --border-dark: #130229;
-  --text: #010113;
-  --text-muted: #555555;
+  /* Warna dasar (tetap dominan putih) */
+  --bg: #00050c;
+  --bg-soft: #fffbfb;
+  --border: #b6b6b9;
+  --border-dark: #b3b3bc;
+
+  /* Warna teks */
+  --text: #ededf5;
+  --text-muted: #52525b;
+
+  /* Warna aksen utama (biru tua netral) */
+  --accent: #eeeeee;
+  --accent-hover: #c9cdd2;
+  --accent-soft: #eef2f6;
+
+  /* Tipografi */
   --font: "IBM Plex Sans", Arial, sans-serif;
-  --radius: 6px;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-h2: clamp(1.45rem, 3vw, 1.8rem);
+  --text-h1: clamp(1.95rem, 5.5vw, 2.75rem);
+
+  /* Sudut & bayangan halus */
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-full: 50%;
+  --shadow-sm: 0 2px 8px rgba(24, 24, 27, 0.05);
+  --shadow-md: 0 8px 20px rgba(24, 24, 27, 0.08);
+
+  /* Tata letak & jarak */
+  --container-max: 1000px;
+  --section-space: clamp(3rem, 6vw, 4.5rem);
+
+  /* Transisi */
   --transition: 0.2s ease;
+  --transition-slow: 0.3s ease;
 }
 
 /* Reset dasar (mobile-first) */
