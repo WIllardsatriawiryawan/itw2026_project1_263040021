@@ -2,17 +2,17 @@
    VARIABEL DESAIN (:root)
    ========================================= */
 :root {
-  /* Warna dasar (tetap dominan putih) */
-  --bg: #00050c;
+  /* Warna dasar  */
+  --bg: #f3f4f6;
   --bg-soft: #fffbfb;
-  --border: #b6b6b9;
-  --border-dark: #b3b3bc;
+  --border: #060606;
+  --border-dark: #0d0d0d;
 
   /* Warna teks */
-  --text: #ededf5;
-  --text-muted: #52525b;
+  --text: #010110;
+  --text-muted: #020202;
 
-  /* Warna aksen utama (biru tua netral) */
+  /* Warna aksen utama  */
   --accent: #eeeeee;
   --accent-hover: #c9cdd2;
   --accent-soft: #eef2f6;
@@ -310,12 +310,12 @@ section[id] {
 }
 
 .hero-photo {
-  width: min(280px) 300%;
+  width: min(280px, 100%);
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: top center;
   border-radius: 50%;
-  border: 3px solid var(--border);
+  border: 2px solid var(--border);
 }
 
 /* Tentang Saya */
