@@ -1,58 +1,45 @@
 /* =========================================
-   1. CSS VARIABLES (:root) & DARK MODE
+   1. WARNA, TIPOGRAFI & MODE GELAP
    ========================================= */
 :root {
-  --bg: #ffffff;
-  --header-bg: rgba(255, 255, 255, 0.94);
-  --surface: #f7f5ff;
-  --surface-card: #ffffff;
-  --border: #e5e1f2;
-  --text: #171525;
-  --text-muted: #524e63;
-  --primary: #6620e8;
-  --primary-hover: #5115c2;
-  --primary-text: #5a18d6;
-  --primary-soft: #efe9ff;
-  --footer-bg: #171525;
-  --footer-text: #f3f1ff;
-  --footer-muted: #cfc9e6;
-  --footer-accent: #b794ff;
-  --shadow: 0 12px 30px rgba(23, 21, 37, 0.08);
-  --radius: 16px;
-  --transition: 0.25s ease;
-  --font-main: "Plus Jakarta Sans", Arial, sans-serif;
+  --bg: #f9f8f5;
+  --surface: #f1efea;
+  --card: #ffffff;
+  --ink: #1e1e1c;
+  --muted: #5c5a54;
+  --border: #dedad1;
+  --accent: #26463f;
+  --accent-hover: #1b332e;
+  --on-accent: #ffffff;
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius: 6px;
+  --transition: 0.22s ease;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0f0d1a;
-    --header-bg: rgba(15, 13, 26, 0.94);
-    --surface: #171428;
-    --surface-card: #1f1b34;
-    --border: #322c4d;
-    --text: #f3f1ff;
-    --text-muted: #beb8d6;
-    --primary: #7c3aed;
-    --primary-hover: #9061f9;
-    --primary-text: #c4b5fd;
-    --primary-soft: #281e47;
-    --footer-bg: #090711;
-    --footer-text: #f3f1ff;
-    --footer-muted: #b8b1d4;
-    --footer-accent: #c4b5fd;
-    --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    --bg: #151513;
+    --surface: #1d1d1a;
+    --card: #22221f;
+    --ink: #edebe5;
+    --muted: #aba89f;
+    --border: #33322d;
+    --accent: #8ab3a8;
+    --accent-hover: #a1c7bd;
+    --on-accent: #121816;
   }
 }
 
 /* =========================================
-   2. RESET & BASE STYLES (MOBILE-FIRST)
+   2. RESET & ATURAN DASAR (MOBILE-FIRST)
    ========================================= */
 *,
 *::before,
 *::after {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 html {
@@ -61,17 +48,19 @@ html {
 }
 
 body {
-  font-family: var(--font-main);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ink);
   background-color: var(--bg);
-  color: var(--text);
-  line-height: 1.65;
   overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
 }
 
 img {
+  display: block;
   max-width: 100%;
   height: auto;
-  display: block;
 }
 
 a {
@@ -79,12 +68,12 @@ a {
 }
 
 section[id] {
-  scroll-margin-top: 84px;
+  scroll-margin-top: 72px;
 }
 
 .container {
   width: 90%;
-  max-width: 1100px;
+  max-width: 1080px;
   margin-inline: auto;
 }
 
