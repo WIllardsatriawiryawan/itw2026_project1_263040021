@@ -32,3 +32,7 @@ Tangkapan layar proyek (images/studikasus1.jpeg, images/studikasus2.jpeg, images
 Font: IBM Plex Sans via Google Fonts.
 
 Ikon tab browser (img/favicon.svg): dibuat dengan SVG sederhana.
+
+- Lighthouse (Accessibility 100 & SEO 100):
+  ![Hasil Lighthouse Desktop](images/Light-House-Dekstop.jpg)
+  ![Hasil Lighthouse Mobile](images/Light-House-Mobile.jpg)
